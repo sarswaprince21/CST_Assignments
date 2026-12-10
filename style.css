@@ -1,0 +1,34 @@
+/* Universal selector */
+* {
+    color: darkgrey;
+}
+
+/* Element selector */
+p {
+    color: darkgreen;
+}
+
+/* Class selector */
+.event-info {
+    background-color: lightyellow;
+    padding: 15px;
+}
+
+/* ID selector */
+#main-heading {
+    background-color: lightblue;
+}
+
+/* Grouping selector */
+h1, p {
+    background-color: lightgrey;
+}
+
+/* Span styling */
+.event-name {
+    color: blue;
+}
+
+.venue {
+    color: red;
+}
